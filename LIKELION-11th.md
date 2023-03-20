@@ -25,7 +25,9 @@
 
 
 ## 2팀
-### 멘토: 김지원
+멘토: **이현승**
+
+멘티: **김지원**, **이자민**, **양종욱**
 <div>
   <a href="https://github.com/JongukYang">
     <img src="https://avatars.githubusercontent.com/u/73643657?v=4" width="100" style="max-width: 100%;">
